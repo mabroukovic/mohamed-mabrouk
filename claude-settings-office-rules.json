@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(open -a \"Microsoft PowerPoint\" *)",
+      "Bash(open -a \"Microsoft Excel\" *)",
+      "Bash(open *.pptx)",
+      "Bash(open *.xlsx)",
+      "Bash(open *.xlsm)",
+      "Bash(osascript -e 'tell application \"Microsoft PowerPoint\"*)",
+      "Bash(osascript -e 'tell application \"Microsoft Excel\"*)"
+    ]
+  }
+}
